@@ -1,0 +1,3 @@
+electrons 1000000
+energy_keV 10
+lines 3561

@@ -1,0 +1,3 @@
+# compare_spectra.py が使った広がり。how = fitted (分解能に合わせた) / specified (指定した)
+W_nm,Ns,enc_e,spread_percent,how
+453,2.341e+05,1000,4,fitted

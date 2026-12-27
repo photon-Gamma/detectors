@@ -1,0 +1,4 @@
+skia-python>=138
+numpy
+# make.py hpd-data を使うときだけ必要
+matplotlib

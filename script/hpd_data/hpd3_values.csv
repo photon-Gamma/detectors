@@ -1,0 +1,20 @@
+# 作成 2026-12-23: make_hpd_data.py。hpd3.md の {名前} に入れる値
+# 元: HPD_Xray (run_all.sh の出力) と須山論文 Fig. 6.3。シミュレーションの値で、実機の値ではない
+name,value,unit,note
+si_ka,1.72,keV,光電面に入った特性 X 線で最も多いエネルギー (Geant4 の原子データ)
+n8,200 万,個,8 keV の電子の数
+reach_pct,58,%,8 keV、光電面に入る ÷ AD から出る
+esc8,12.1,個/1 万光電子,8 keV、AD から光電面側へ出る
+ent8,7.0,個/1 万光電子,8 keV、光電面に入る
+abs8,7.0,個/1 万光電子,8 keV、光電面で吸収
+char_pct,79,%,8 keV、吸収のうち特性 X 線
+one_in,"1,400",個,1 ÷ 吸収の確率 (1427)
+abs4,2.1,個/1 万光電子,4 keV、光電面で吸収
+abs12,12.2,個/1 万光電子,12 keV、光電面で吸収
+depth_med,0.62,um,8 keV、吸収の深さの中央値
+depth30_pct,7,%,8 keV、表面 30 nm までの吸収 (6.8%)
+thin_abs,0.5,回/1 万光電子,表面 30 nm までの吸収だけを数えた場合
+t_xray,10,ps,距離 ÷ 光速
+t_pe,113,ps,2d/v、v = sqrt(2eV/m)。一様な電界、初速 0
+t_delay,0.12,ns,t_xray + t_pe
+meb,1190,倍,須山論文 Fig. 6.3、-8 kV の実測 (読み取り値)

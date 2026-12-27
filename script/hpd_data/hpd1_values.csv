@@ -1,0 +1,13 @@
+# 作成 2026-12-23: make_hpd_data.py。hpd1.md の {名前} に入れる値
+# 元: HPD_FigA1_1 (Fig. A1.1 の計算と gain/events_*keV.npy)。シミュレーションの値で、実機の値ではない
+name,value,unit,note
+a11_rms,0.3,eV/nm,Fig. A1.1 との差の RMS の最大 (0.27)
+bs8,19,%,8 keV の後方散乱の確率 (18.9%、30000 電子)
+w,453,nm,eta = z/W の W。Fig. 6.3 に合わせた値
+w_rms,7,,1〜9 kV の実測との差の RMS
+step_rms,115,,階段の形 (235 nm) の差の RMS
+ideal,"2,222",個,8000 eV ÷ 3.6 eV
+pk453,"1,920",個,8 keV、W = 453 nm のピーク (1919)
+res453,15,%,同、分解能 (14.8%)
+w_now,265,nm,現行製品に合う W (設計資料 9.6 節、入力値)
+res265,4.5,%,8 keV、W = 265 nm の分解能
